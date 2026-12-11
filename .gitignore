@@ -22,3 +22,7 @@
 .claude/
 crashlytics-buildid.txt
 sysinfo.txt
+
+# Android derleme ara dosyalari
+.utmp/
+**/.utmp/

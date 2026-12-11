@@ -1,1 +1,0 @@
-C:\Users\semih\Desktop\DijitalOyunTasarimi\TouchAndMotionGame\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\6g52371n\obj\arm64-v8a
